@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background: linear-gradient(rgb(0,204,255), rgba(0,170,255,0.7));
+    position: relative;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    background: white;
+    padding: 8px;
+}
+
+.items {
+    display: flex;
+    list-style: none;
+}
+
+.items li {
+    margin: 0 15px;
+}
+
+.items a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+.user {
+    background: white;
+    padding: 5px 10px;
+    border: 1px solid black;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 26px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-list {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 70%;
+    height: 100vh;
+    background: black;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-list a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.menu-btn:focus + .menu-list {
+    display: flex;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.left {
+    width: 50%;
+}
+
+.heading {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.blue {
+    color: #1da1f2;
+}
+
+.info {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.cta {
+    padding: 12px 20px;
+    background: #1da1f2;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.right img {
+    width: 300px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .right img {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 316px) {
+    .items {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .right img {
+        width: 200px;
+        margin-top: 20px;
+    }
+}
